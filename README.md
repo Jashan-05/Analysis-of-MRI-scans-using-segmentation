@@ -1,5 +1,4 @@
 # Custom Lightweight U-Net for Image Segmentation
-By: sakshampandit77-cyber
 
 This repository contains a custom, optimized U-Net deep learning architecture implemented from scratch using Keras and TensorFlow. It is specifically designed for highly accurate image segmentation tasks, particularly in biomedical imaging.
 
