@@ -46,7 +46,7 @@ python main.py
 This will:
 1. Initialize the custom U-Net model.
 2. Train the model using the provided data generators.
-3. Save the best-performing model weights to `unet_membrane.hdf5`.
+3. Save the best-performing model weights to `unet_membrane.keras`.
 4. Run inference on the test images and save the segmented output masks to `data/membrane/test`.
 
 ## Performance
